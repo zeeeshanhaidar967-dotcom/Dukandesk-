@@ -151,7 +151,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-nav-active-pill text-primary flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-nav-active-pill text-nav-active-text flex items-center justify-center">
               <Layers className="w-4 h-4" />
             </div>
             <div>
@@ -203,7 +203,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
               </p>
               <div className="flex items-center gap-2 pt-1">
                 <label className="cursor-pointer px-2.5 py-1.5 rounded-lg bg-card hover:bg-inner text-ink text-[11px] font-medium flex items-center gap-1.5 border border-line-strong transition-colors">
-                  <Upload className="w-3.5 h-3.5 text-primary" />
+                  <Upload className="w-3.5 h-3.5 text-nav-active-text" />
                   <span>Choose Photo</span>
                   <input
                     type="file"
@@ -242,7 +242,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Kajaria 600x600mm Glazed Vitrified Tiles"
-              className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-medium text-left focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-medium text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
             />
           </div>
 
@@ -254,7 +254,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={category}
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-2.5 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-2.5 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               >
                 {existingCategories.map((c) => (
                   <option key={c} value={c}>{c}</option>
@@ -273,7 +273,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                   value={customCategory}
                   onChange={(e) => setCustomCategory(e.target.value)}
                   placeholder="Enter new category"
-                  className="w-full mt-1.5 bg-card border border-line rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full mt-1.5 bg-input-bg border border-line-strong rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
                 />
               )}
             </div>
@@ -291,7 +291,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={brand}
                 onChange={(e) => setBrand(e.target.value)}
                 placeholder="e.g. Kajaria, Jaquar"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
@@ -310,7 +310,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={producer}
                 onChange={(e) => setProducer(e.target.value)}
                 placeholder="e.g. Kajaria Ceramics Ltd"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -326,7 +326,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={supplier}
                 onChange={(e) => setSupplier(e.target.value)}
                 placeholder="e.g. Metro Tiles Depot"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
@@ -363,7 +363,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={customUnit}
                 onChange={(e) => setCustomUnit(e.target.value)}
                 placeholder="Specify custom unit (e.g. Bundle, Roll)"
-                className="w-full mt-1.5 bg-card border border-line rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full mt-1.5 bg-input-bg border border-line-strong rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             )}
           </div>
@@ -384,7 +384,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={purchasePrice}
                 onChange={(e) => setPurchasePrice(e.target.value)}
                 placeholder="e.g. 650"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono font-bold text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono font-bold text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -393,7 +393,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 <label className="text-ink font-semibold block">
                   Selling Price ({settings.currencySymbol})
                 </label>
-                <span className="text-[10px] text-badge-yellow-text font-semibold bg-badge-yellow-bg px-1.5 py-0.5 rounded border border-accent/30">
+                <span className="text-[10px] text-badge-yellow-text font-semibold bg-badge-yellow-bg px-1.5 py-0.5 rounded border border-badge-yellow-text/35">
                   Optional
                 </span>
               </div>
@@ -406,7 +406,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={sellingPrice}
                 onChange={(e) => setSellingPrice(e.target.value)}
                 placeholder="Optional (Price not set)"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono font-bold text-left placeholder:font-normal placeholder:text-muted placeholder:text-xs focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono font-bold text-left placeholder:font-normal placeholder:text-muted placeholder:text-xs focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
               <p className="text-[10px] text-muted mt-0.5">
                 Leave empty if retail price is not yet decided
@@ -430,7 +430,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={currentStock}
                 onChange={(e) => setCurrentStock(e.target.value)}
                 placeholder="e.g. 100"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -448,7 +448,7 @@ export const ProductFormModal: React.FC<ProductFormModalProps> = ({
                 value={minStockLevel}
                 onChange={(e) => setMinStockLevel(e.target.value)}
                 placeholder="e.g. 15"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>

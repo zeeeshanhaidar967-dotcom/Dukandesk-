@@ -362,13 +362,13 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
 
       {/* Error notification banner */}
       {errorMessage && (
-        <div className="p-3.5 bg-rose-950/80 border border-rose-500/40 rounded-2xl text-rose-300 text-xs flex items-start gap-2.5 shadow-lg animate-fadeIn">
-          <AlertCircle className="w-4 h-4 shrink-0 text-rose-400 mt-0.5" />
+        <div className="p-3.5 bg-badge-red-bg border border-badge-red-text/35 rounded-2xl text-badge-red-text text-xs flex items-start gap-2.5 shadow-card animate-fadeIn">
+          <AlertCircle className="w-4 h-4 shrink-0 text-badge-red-text mt-0.5" />
           <div className="flex-1">{errorMessage}</div>
           <button
             type="button"
             onClick={() => setErrorMessage(null)}
-            className="text-rose-400 hover:text-white cursor-pointer"
+            className="text-badge-red-text hover:text-ink cursor-pointer"
           >
             <X className="w-3.5 h-3.5" />
           </button>
@@ -509,7 +509,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
           <div className="p-4 bg-card border border-line rounded-3xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-card">
             <div>
               <div className="flex items-center gap-2">
-                <span className="px-2.5 py-0.5 bg-badge-green-bg text-badge-green-text border border-line-strong rounded-full text-[10px] font-bold uppercase tracking-wider">
+                <span className="px-2.5 py-0.5 bg-badge-green-bg text-badge-green-text border border-badge-green-text/35 rounded-full text-[10px] font-bold uppercase tracking-wider">
                   Draft For Review
                 </span>
                 {draft.billNumber && (
@@ -581,7 +581,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
 
           {/* Warning banner if OCR detected uncertain items */}
           {draft.warningNotice && (
-            <div className="p-3 bg-badge-yellow-bg border border-line-strong rounded-2xl text-badge-yellow-text text-xs flex items-center gap-2">
+            <div className="p-3 bg-badge-yellow-bg border border-badge-yellow-text/35 rounded-2xl text-badge-yellow-text text-xs flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 shrink-0 text-badge-yellow-text" />
               <span>{draft.warningNotice}</span>
             </div>
@@ -602,7 +602,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   setNewCustPhone(draft.detectedCustomerPhone || '');
                   setShowQuickCustomerModal(true);
                 }}
-                className="text-xs font-bold text-primary hover:underline flex items-center gap-1 cursor-pointer"
+                className="text-xs font-bold text-nav-active-text hover:underline flex items-center gap-1 cursor-pointer"
               >
                 <Plus className="w-3 h-3" />
                 <span>New Client</span>
@@ -615,7 +615,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   value={selectedCustomerId}
                   style={{ direction: 'ltr', textAlign: 'left' }}
                   onChange={(e) => setSelectedCustomerId(e.target.value)}
-                  className="w-full bg-card border border-line-strong text-ink rounded-xl px-3.5 py-2.5 text-xs font-medium focus:ring-1 focus:ring-primary outline-none cursor-pointer"
+                  className="w-full bg-input-bg border border-line-strong text-ink rounded-xl px-3.5 py-2.5 text-xs font-medium focus:ring-1 focus:ring-line-strong outline-none cursor-pointer"
                 >
                   <option value="" disabled>
                     -- Select Customer --
@@ -642,7 +642,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   placeholder="Bill reference / notes"
                   value={saleNotes}
                   onChange={(e) => setSaleNotes(e.target.value)}
-                  className="w-full bg-card border border-line-strong text-ink rounded-xl px-3.5 py-2.5 text-xs focus:ring-1 focus:ring-primary outline-none text-left"
+                  className="w-full bg-input-bg border border-line-strong text-ink rounded-xl px-3.5 py-2.5 text-xs focus:ring-1 focus:ring-line-strong outline-none text-left"
                 />
               </div>
             </div>
@@ -663,7 +663,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
               <button
                 type="button"
                 onClick={handleAddMissingItem}
-                className="px-3 py-1.5 bg-card hover:bg-inner text-primary rounded-xl text-xs font-bold border border-line-strong flex items-center gap-1.5 cursor-pointer transition-all"
+                className="px-3 py-1.5 bg-card hover:bg-inner text-nav-active-text rounded-xl text-xs font-bold border border-line-strong flex items-center gap-1.5 cursor-pointer transition-all"
               >
                 <Plus className="w-3.5 h-3.5" />
                 <span>Add Item</span>
@@ -704,17 +704,17 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
 
                       {/* Confidence Badge */}
                       {isNoMatch ? (
-                        <span className="px-2 py-0.5 rounded-md bg-badge-red-bg border border-line-strong text-badge-red-text text-[10px] font-bold flex items-center gap-1">
+                        <span className="px-2 py-0.5 rounded-md bg-badge-red-bg border border-badge-red-text/35 text-badge-red-text text-[10px] font-bold flex items-center gap-1">
                           <AlertCircle className="w-3 h-3" />
                           <span>No Match — Please Select Product</span>
                         </span>
                       ) : isUncertain ? (
-                        <span className="px-2 py-0.5 rounded-md bg-badge-yellow-bg border border-line-strong text-badge-yellow-text text-[10px] font-bold flex items-center gap-1">
+                        <span className="px-2 py-0.5 rounded-md bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text text-[10px] font-bold flex items-center gap-1">
                           <AlertTriangle className="w-3 h-3" />
                           <span>⚠️ Product Match Uncertain</span>
                         </span>
                       ) : (
-                        <span className="px-2 py-0.5 rounded-md bg-badge-green-bg border border-line-strong text-badge-green-text text-[10px] font-bold flex items-center gap-1">
+                        <span className="px-2 py-0.5 rounded-md bg-badge-green-bg border border-badge-green-text/35 text-badge-green-text text-[10px] font-bold flex items-center gap-1">
                           <CheckCircle2 className="w-3 h-3" />
                           <span>✓ Verified Match</span>
                         </span>
@@ -731,7 +731,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                           value={item.matchedProductId || ''}
                           style={{ direction: 'ltr', textAlign: 'left' }}
                           onChange={(e) => handleUpdateItem(item.id, { matchedProductId: e.target.value })}
-                          className={`w-full bg-card border rounded-xl px-3 py-2 text-xs font-semibold outline-none cursor-pointer ${
+                          className={`w-full bg-input-bg border rounded-xl px-3 py-2 text-xs font-semibold outline-none cursor-pointer ${
                             isNoMatch
                               ? 'border-badge-red-text text-badge-red-text'
                               : isUncertain
@@ -820,7 +820,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                               unitPrice: isNaN(val) ? 0 : Math.max(0, val),
                             });
                           }}
-                          className="w-full bg-card border border-line-strong text-ink rounded-xl px-2.5 py-1.5 text-xs font-bold outline-none text-left"
+                          className="w-full bg-input-bg border border-line-strong text-ink rounded-xl px-2.5 py-1.5 text-xs font-bold outline-none text-left"
                         />
                       </div>
 
@@ -863,7 +863,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   value={paymentMethod}
                   style={{ direction: 'ltr', textAlign: 'left' }}
                   onChange={(e) => setPaymentMethod(e.target.value as any)}
-                  className="w-full bg-card border border-line-strong text-ink rounded-xl px-3 py-2 text-xs font-semibold outline-none cursor-pointer"
+                  className="w-full bg-input-bg border border-line-strong text-ink rounded-xl px-3 py-2 text-xs font-semibold outline-none cursor-pointer"
                 >
                   <option value="Cash">Cash</option>
                   <option value="UPI">UPI / Digital</option>
@@ -895,7 +895,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                       setIsManualPaidEdited(true);
                       setAmountPaidInput(e.target.value);
                     }}
-                    className="w-full bg-card border border-line-strong text-ink rounded-xl px-3 py-2 text-xs font-bold outline-none text-left"
+                    className="w-full bg-input-bg border border-line-strong text-ink rounded-xl px-3 py-2 text-xs font-bold outline-none text-left"
                   />
                   <button
                     type="button"
@@ -914,7 +914,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
 
             {/* Remaining balance notice if partial/credit */}
             {remainingBalance > 0 && (
-              <div className="p-2.5 bg-badge-yellow-bg border border-line-strong rounded-xl text-badge-yellow-text text-xs flex items-center justify-between">
+              <div className="p-2.5 bg-badge-yellow-bg border border-badge-yellow-text/35 rounded-xl text-badge-yellow-text text-xs flex items-center justify-between">
                 <span>Remaining Ledger Balance (Due):</span>
                 <span className="font-bold">
                   {formatCurrency(remainingBalance, settings.currencySymbol)}
@@ -951,7 +951,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
           <div className="bg-card border border-line rounded-3xl p-6 w-full max-w-sm space-y-4 shadow-card animate-scaleUp">
             <div className="flex items-center justify-between">
               <h3 className="text-sm font-bold text-ink flex items-center gap-2">
-                <User className="w-4 h-4 text-primary" />
+                <User className="w-4 h-4 text-nav-active-text" />
                 <span>Quick Add Client</span>
               </h3>
               <button
@@ -976,7 +976,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   placeholder="e.g. Ramesh Kumar"
                   value={newCustName}
                   onChange={(e) => setNewCustName(e.target.value)}
-                  className="w-full bg-card border border-line-strong rounded-xl px-3.5 py-2 text-xs text-ink outline-none focus:ring-1 focus:ring-primary text-left"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3.5 py-2 text-xs text-ink outline-none focus:ring-1 focus:ring-line-strong text-left"
                 />
               </div>
 
@@ -991,7 +991,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   placeholder="e.g. 9876543210"
                   value={newCustPhone}
                   onChange={(e) => setNewCustPhone(e.target.value)}
-                  className="w-full bg-card border border-line-strong rounded-xl px-3.5 py-2 text-xs text-ink outline-none focus:ring-1 focus:ring-primary text-left"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3.5 py-2 text-xs text-ink outline-none focus:ring-1 focus:ring-line-strong text-left"
                 />
               </div>
 
@@ -1006,7 +1006,7 @@ export const BillPhotoSaleView: React.FC<BillPhotoSaleViewProps> = ({
                   placeholder="e.g. College Road, Biraul"
                   value={newCustAddress}
                   onChange={(e) => setNewCustAddress(e.target.value)}
-                  className="w-full bg-card border border-line-strong rounded-xl px-3.5 py-2 text-xs text-ink outline-none focus:ring-1 focus:ring-primary text-left"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3.5 py-2 text-xs text-ink outline-none focus:ring-1 focus:ring-line-strong text-left"
                 />
               </div>
 

@@ -530,7 +530,7 @@ export default function App() {
   if (isAuthChecking) {
     return (
       <div className="min-h-screen bg-page flex flex-col items-center justify-center text-ink">
-        <RefreshCw className="w-8 h-8 text-primary animate-spin mb-3" />
+        <RefreshCw className="w-8 h-8 text-nav-active-text animate-spin mb-3" />
         <p className="text-sm font-semibold tracking-wide text-ink">Connecting to MAHARAJA MARBLE Cloud...</p>
         <span className="text-xs text-muted mt-1">Verifying secure Firebase credentials</span>
       </div>
@@ -563,7 +563,7 @@ export default function App() {
   if (!userProfile) {
     return (
       <div className="min-h-screen bg-page flex flex-col items-center justify-center text-ink">
-        <RefreshCw className="w-8 h-8 text-primary animate-spin mb-3" />
+        <RefreshCw className="w-8 h-8 text-nav-active-text animate-spin mb-3" />
         <p className="text-sm font-semibold tracking-wide text-ink">Synchronizing profile...</p>
         <span className="text-xs text-muted mt-1">Verifying user permissions</span>
       </div>
@@ -624,7 +624,7 @@ export default function App() {
         <main className="flex-1 p-4 overflow-y-auto pb-24">
           {/* Drive status notice if permissions were skipped or failed */}
           {driveNotice && (
-            <div className="mb-3.5 p-3.5 bg-badge-yellow-bg border border-line-strong rounded-2xl text-badge-yellow-text text-xs flex items-center justify-between gap-2 shadow-sm animate-fadeIn">
+            <div className="mb-3.5 p-3.5 bg-badge-yellow-bg border border-badge-yellow-text/35 rounded-2xl text-badge-yellow-text text-xs flex items-center justify-between gap-2 shadow-sm animate-fadeIn">
               <div className="flex items-center gap-2">
                 <span className="font-bold text-badge-yellow-text">Notice:</span>
                 <span className="text-badge-yellow-text">{driveNotice}</span>

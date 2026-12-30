@@ -93,7 +93,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       <div className="bg-card border border-line rounded-2xl p-3 shadow-card">
         <div className="flex items-center justify-between gap-2 mb-2">
           <div className="flex items-center gap-1.5 text-xs font-semibold text-ink">
-            <Calendar className="w-3.5 h-3.5 text-primary" />
+            <Calendar className="w-3.5 h-3.5 text-nav-active-text" />
             <span>Time Period Filter</span>
           </div>
           <span className="text-[11px] text-muted font-mono">
@@ -140,7 +140,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 value={customRange.startDate}
                 onChange={(e) => setCustomRange((prev) => ({ ...prev, startDate: e.target.value }))}
-                className="w-full bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left"
+                className="w-full bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left"
               />
             </div>
             <div>
@@ -151,7 +151,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 value={customRange.endDate}
                 onChange={(e) => setCustomRange((prev) => ({ ...prev, endDate: e.target.value }))}
-                className="w-full bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left"
+                className="w-full bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left"
               />
             </div>
           </div>
@@ -239,7 +239,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <div className="bg-card border border-line rounded-2xl p-4 relative overflow-hidden shadow-card">
           <div className="flex items-center justify-between text-xs text-muted mb-1">
             <span>Total Gross Sales</span>
-            <Receipt className="w-4 h-4 text-primary" />
+            <Receipt className="w-4 h-4 text-nav-active-text" />
           </div>
           <div className="text-xl sm:text-2xl font-bold tabular-nums text-ink">
             {formatCurrency(metrics.totalSales, currencySymbol)}
@@ -364,7 +364,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <button
             type="button"
             onClick={onNavigateToSale}
-            className="text-[11px] text-primary hover:text-primary-hover font-medium cursor-pointer"
+            className="text-[11px] text-nav-active-text hover:text-nav-active-text/80 font-medium cursor-pointer"
           >
             + New Sale
           </button>
@@ -420,7 +420,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <button
             type="button"
             onClick={onOpenReceivePayment}
-            className="text-[11px] text-primary hover:text-primary-hover font-medium cursor-pointer"
+            className="text-[11px] text-nav-active-text hover:text-nav-active-text/80 font-medium cursor-pointer"
           >
             + Receive Payment
           </button>

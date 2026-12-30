@@ -115,7 +115,7 @@ export function StockViewerDashboard({
       <div className="bg-primary p-4 sm:p-5 rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-white">
         <div>
           <div className="flex items-center gap-2">
-            <span className="px-2.5 py-0.5 bg-nav-active-pill border border-badge-green-text/35 text-primary font-bold text-[10px] rounded-full uppercase tracking-wider inline-flex items-center gap-1">
+            <span className="px-2.5 py-0.5 bg-nav-active-pill border border-badge-green-text/35 text-nav-active-text font-bold text-[10px] rounded-full uppercase tracking-wider inline-flex items-center gap-1">
               <Eye className="w-3 h-3" />
               Stock Viewer Mode
             </span>
@@ -133,7 +133,7 @@ export function StockViewerDashboard({
         <button
           type="button"
           onClick={onLogout}
-          className="self-start sm:self-center px-3 py-1.5 bg-card/10 hover:bg-card/20 border border-white/20 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
+          className="self-start sm:self-center px-3 py-1.5 bg-white/15 hover:bg-white/25 border border-white/28 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
         >
           <LogOut className="w-3.5 h-3.5" />
           <span>Sign Out</span>
@@ -222,7 +222,7 @@ export function StockViewerDashboard({
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search products by name, category, or brand..."
-            className="w-full bg-card border border-line-strong rounded-xl pl-10 pr-4 py-2 text-sm text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary transition-colors text-left"
+            className="w-full bg-input-bg border border-line-strong rounded-xl pl-10 pr-4 py-2 text-sm text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong transition-colors text-left"
           />
           {searchQuery && (
             <button
@@ -281,7 +281,7 @@ export function StockViewerDashboard({
               setStatusFilter('ALL');
               setSearchQuery('');
             }}
-            className="text-primary hover:underline font-medium cursor-pointer"
+            className="text-nav-active-text hover:underline font-medium cursor-pointer"
           >
             Reset All Filters
           </button>
@@ -382,7 +382,7 @@ export function StockViewerDashboard({
 
       {/* Security notice footer for stock viewers */}
       <div className="p-3 bg-inner border border-line-strong rounded-xl text-[11px] text-muted flex items-center gap-2">
-        <ShieldAlert className="w-4 h-4 text-primary shrink-0" />
+        <ShieldAlert className="w-4 h-4 text-nav-active-text shrink-0" />
         <span>
           Stock Viewer role is restricted to real-time inventory quantity and selling price viewing. Customer, billing, profit, and purchase cost records are secured by Firebase Firestore rules.
         </span>

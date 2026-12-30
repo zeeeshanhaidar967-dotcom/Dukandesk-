@@ -370,7 +370,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
           <div className="flex items-center justify-between">
             <div>
               <h2 className="text-base font-bold text-ink flex items-center gap-2">
-                <ShoppingCart className="w-5 h-5 text-primary" />
+                <ShoppingCart className="w-5 h-5 text-nav-active-text" />
                 <span>New Sale (Point of Sale)</span>
               </h2>
               <p className="text-xs text-muted">
@@ -416,7 +416,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search products by name, brand..."
-                className="w-full bg-card border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                className="w-full bg-input-bg border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
               />
               {searchQuery && (
                 <button
@@ -523,14 +523,14 @@ export const SalesView: React.FC<SalesViewProps> = ({
           <div className="bg-card border border-line rounded-2xl p-3.5 space-y-2.5 shadow-card">
             <div className="flex items-center justify-between">
               <label className="text-xs font-bold text-ink flex items-center gap-1.5">
-                <User className="w-3.5 h-3.5 text-primary" />
+                <User className="w-3.5 h-3.5 text-nav-active-text" />
                 <span>Customer</span>
               </label>
 
               <button
                 type="button"
                 onClick={() => setShowQuickCustomerModal(true)}
-                className="text-[11px] text-primary hover:text-primary-hover font-semibold flex items-center gap-1"
+                className="text-[11px] text-nav-active-text hover:text-nav-active-text/80 font-semibold flex items-center gap-1"
               >
                 <UserPlus className="w-3 h-3" />
                 <span>+ Quick New</span>
@@ -541,7 +541,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
               value={selectedCustomerId}
               style={{ direction: 'ltr', textAlign: 'left' }}
               onChange={(e) => setSelectedCustomerId(e.target.value)}
-              className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-xs text-ink focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-xs text-ink focus:outline-none focus:ring-1 focus:ring-line-strong"
             >
               {customers.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -650,7 +650,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                                 handleUpdateQuantity(item.product.id, 1);
                               }
                             }}
-                            className="w-14 text-center bg-card border border-line-strong rounded-lg py-1 text-xs text-ink font-mono"
+                            className="w-14 text-center bg-input-bg border border-line-strong rounded-lg py-1 text-xs text-ink font-mono"
                           />
                           <button
                             type="button"
@@ -745,7 +745,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                         setIsManualPaidEdited(true);
                         setAmountPaidInput(e.target.value);
                       }}
-                      className="w-full bg-card border border-line-strong rounded-xl pl-7 pr-3 py-2 text-xs font-mono font-bold text-ink focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                      className="w-full bg-input-bg border border-line-strong rounded-xl pl-7 pr-3 py-2 text-xs font-mono font-bold text-ink focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
                       placeholder="Enter amount paid"
                     />
                   </div>
@@ -796,7 +796,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                     value={saleNotes}
                     onChange={(e) => setSaleNotes(e.target.value)}
                     placeholder="Optional memo (e.g. site delivery, cheque details)"
-                    className="w-full bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                    className="w-full bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
                   />
                 </div>
 
@@ -821,7 +821,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
           <div className="bg-card border border-line rounded-2xl max-w-sm w-full p-5 space-y-4 shadow-card">
             <div className="flex items-center justify-between border-b border-line pb-2">
               <h3 className="text-sm font-bold text-ink flex items-center gap-2">
-                <UserPlus className="w-4 h-4 text-primary" />
+                <UserPlus className="w-4 h-4 text-nav-active-text" />
                 <span>Quick Add Customer</span>
               </h3>
               <button
@@ -847,7 +847,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                   value={newCustName}
                   onChange={(e) => setNewCustName(e.target.value)}
                   placeholder="e.g. Ramesh Kumar (Contractor)"
-                  className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
                 />
               </div>
 
@@ -862,7 +862,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                   value={newCustPhone}
                   onChange={(e) => setNewCustPhone(e.target.value)}
                   placeholder="e.g. +91 98234 11223"
-                  className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
                 />
               </div>
 
@@ -878,7 +878,7 @@ export const SalesView: React.FC<SalesViewProps> = ({
                   value={newCustAddress}
                   onChange={(e) => setNewCustAddress(e.target.value)}
                   placeholder="e.g. Sector 18, House 42"
-                  className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
                 />
               </div>
 

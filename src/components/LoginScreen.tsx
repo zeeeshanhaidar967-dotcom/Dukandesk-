@@ -86,7 +86,7 @@ export function LoginScreen({ onLoginSuccess, shopName }: LoginScreenProps) {
             Enterprise Cloud Management & Real-Time Sync
           </p>
 
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-badge-green-bg border border-line-strong rounded-full text-[11px] font-semibold text-badge-green-text mt-3">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-badge-green-bg border border-badge-green-text/35 rounded-full text-[11px] font-semibold text-badge-green-text mt-3">
             <ShieldCheck className="w-3.5 h-3.5" />
             Authorized Google Workspace Access
           </div>
@@ -149,7 +149,7 @@ export function LoginScreen({ onLoginSuccess, shopName }: LoginScreenProps) {
         {/* Role Permissions Information Box */}
         <div className="mt-7 pt-5 border-t border-line">
           <div className="text-[11px] font-semibold text-muted uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-primary" />
+            <Sparkles className="w-3.5 h-3.5 text-nav-active-text" />
             Multi-User Roles & Permissions
           </div>
           <div className="grid grid-cols-2 gap-2 text-[11px]">

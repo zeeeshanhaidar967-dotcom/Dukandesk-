@@ -175,7 +175,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
             <button
               type="button"
               onClick={() => onOpenStockIn()}
-              className="px-3 py-1.5 rounded-xl bg-inner hover:bg-inner text-primary border border-line-strong text-xs font-semibold flex items-center gap-1.5 active:scale-95 transition-all"
+              className="px-3 py-1.5 rounded-xl bg-inner hover:bg-inner text-nav-active-text border border-line-strong text-xs font-semibold flex items-center gap-1.5 active:scale-95 transition-all"
             >
               <PackagePlus className="w-4 h-4" />
               <span>+ Add Stock</span>
@@ -256,7 +256,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                     ? "Search catalogue by name, category, or brand..."
                     : "Search products by name, brand, producer, supplier..."
                 }
-                className="w-full bg-card border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                className="w-full bg-input-bg border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
               />
             </div>
 
@@ -274,7 +274,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                   value={categoryFilter}
                   style={{ direction: 'ltr', textAlign: 'left' }}
                   onChange={(e) => setCategoryFilter(e.target.value)}
-                  className="w-full bg-card border border-line-strong rounded-lg px-2 py-1.5 text-ink text-[11px] focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full bg-input-bg border border-line-strong rounded-lg px-2 py-1.5 text-ink text-[11px] focus:outline-none focus:ring-1 focus:ring-line-strong"
                 >
                   {categories.map((c) => (
                     <option key={c} value={c}>{c}</option>
@@ -288,7 +288,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                   value={brandFilter}
                   style={{ direction: 'ltr', textAlign: 'left' }}
                   onChange={(e) => setBrandFilter(e.target.value)}
-                  className="w-full bg-card border border-line-strong rounded-lg px-2 py-1.5 text-ink text-[11px] focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full bg-input-bg border border-line-strong rounded-lg px-2 py-1.5 text-ink text-[11px] focus:outline-none focus:ring-1 focus:ring-line-strong"
                 >
                   {brands.map((b) => (
                     <option key={b} value={b}>{b}</option>
@@ -303,7 +303,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                     value={producerFilter}
                     style={{ direction: 'ltr', textAlign: 'left' }}
                     onChange={(e) => setProducerFilter(e.target.value)}
-                    className="w-full bg-card border border-line-strong rounded-lg px-2 py-1.5 text-ink text-[11px] focus:outline-none focus:ring-1 focus:ring-primary"
+                    className="w-full bg-input-bg border border-line-strong rounded-lg px-2 py-1.5 text-ink text-[11px] focus:outline-none focus:ring-1 focus:ring-line-strong"
                   >
                     {producers.map((p) => (
                       <option key={p} value={p}>{p}</option>
@@ -477,10 +477,10 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                         <button
                           type="button"
                           onClick={() => setInspectProduct(p)}
-                          className="text-[11px] text-muted hover:text-primary flex items-center gap-1 font-medium transition-colors"
+                          className="text-[11px] text-muted hover:text-nav-active-text flex items-center gap-1 font-medium transition-colors"
                           title="View Product Details"
                         >
-                          <Eye className="w-3 h-3 text-primary" />
+                          <Eye className="w-3 h-3 text-nav-active-text" />
                           <span>Details</span>
                         </button>
                       </div>
@@ -529,7 +529,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
           <div className="p-3 bg-card border border-line rounded-2xl flex items-center justify-between text-xs shadow-card">
             <div>
               <h3 className="font-bold text-ink flex items-center gap-1.5">
-                <History className="w-4 h-4 text-primary" />
+                <History className="w-4 h-4 text-nav-active-text" />
                 <span>Stock Movement Audit Trail</span>
               </h3>
               <p className="text-[11px] text-muted mt-0.5">

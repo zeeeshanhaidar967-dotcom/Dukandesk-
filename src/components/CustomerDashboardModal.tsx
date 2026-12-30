@@ -223,7 +223,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
         {/* Customer Profile Header */}
         <div className="flex items-center justify-between border-b border-line-strong pb-3 shrink-0">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-nav-active-pill text-primary flex items-center justify-center font-bold text-sm shrink-0 border border-badge-green-text/35">
+            <div className="w-10 h-10 rounded-xl bg-nav-active-pill text-nav-active-text flex items-center justify-center font-bold text-sm shrink-0 border border-badge-green-text/35">
               <User className="w-5 h-5" />
             </div>
             <div className="min-w-0">
@@ -327,7 +327,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
             onClick={() => setActiveTab('bills')}
             className={`flex-1 py-1.5 rounded-lg text-center transition-all cursor-pointer ${
               activeTab === 'bills'
-                ? 'bg-card text-primary shadow-card font-bold'
+                ? 'bg-card text-nav-active-text shadow-card font-bold'
                 : 'text-muted hover:text-ink'
             }`}
           >
@@ -339,7 +339,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
             onClick={() => setActiveTab('timeline')}
             className={`flex-1 py-1.5 rounded-lg text-center transition-all cursor-pointer ${
               activeTab === 'timeline'
-                ? 'bg-card text-primary shadow-card font-bold'
+                ? 'bg-card text-nav-active-text shadow-card font-bold'
                 : 'text-muted hover:text-ink'
             }`}
           >
@@ -351,7 +351,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
             onClick={() => setActiveTab('payments')}
             className={`flex-1 py-1.5 rounded-lg text-center transition-all cursor-pointer ${
               activeTab === 'payments'
-                ? 'bg-card text-primary shadow-card font-bold'
+                ? 'bg-card text-nav-active-text shadow-card font-bold'
                 : 'text-muted hover:text-ink'
             }`}
           >
@@ -502,7 +502,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
 
                         {/* Linked Returns Callout if this bill had returns */}
                         {sale.returnedAmount && sale.returnedAmount > 0 && (
-                          <div className="p-2 rounded-xl bg-badge-red-bg border border-badge-red-text/25 text-[11px] space-y-1">
+                          <div className="p-2 rounded-xl bg-badge-red-bg border border-badge-red-text/35 text-[11px] space-y-1">
                             <div className="flex items-center justify-between text-badge-red-text font-semibold">
                               <span className="flex items-center gap-1">
                                 <RotateCcw className="w-3 h-3 text-badge-red-text" />
@@ -579,7 +579,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
                             onClick={() => onOpenSaleReceipt(sale)}
                             className="px-3 py-1.5 rounded-xl bg-card hover:bg-inner text-ink border border-line-strong text-[11px] font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
                           >
-                            <Share2 className="w-3.5 h-3.5 text-primary" />
+                            <Share2 className="w-3.5 h-3.5 text-nav-active-text" />
                             <span>Share Bill</span>
                           </button>
 
@@ -653,10 +653,10 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
                           <button
                             type="button"
                             onClick={() => onOpenSaleReceipt(item.originalSale!)}
-                            className="px-2 py-0.5 rounded bg-card hover:bg-inner text-primary border border-line-strong text-[10px] font-mono font-bold flex items-center gap-1 transition-colors cursor-pointer"
+                            className="px-2 py-0.5 rounded bg-card hover:bg-inner text-nav-active-text border border-line-strong text-[10px] font-mono font-bold flex items-center gap-1 transition-colors cursor-pointer"
                           >
                             <span>Open Sale Bill</span>
-                            <ExternalLink className="w-2.5 h-2.5 text-primary" />
+                            <ExternalLink className="w-2.5 h-2.5 text-nav-active-text" />
                           </button>
                         )}
                       </div>
@@ -746,7 +746,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
                             onClick={() => onOpenReturnReceipt(ret)}
                             className="px-3 py-1.5 rounded-xl bg-card hover:bg-inner text-ink border border-line-strong text-[11px] font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
                           >
-                            <Share2 className="w-3.5 h-3.5 text-primary" />
+                            <Share2 className="w-3.5 h-3.5 text-nav-active-text" />
                             <span>Share Bill</span>
                           </button>
                         )}
@@ -829,7 +829,7 @@ export const CustomerDashboardModal: React.FC<CustomerDashboardModalProps> = ({
                             <button
                               type="button"
                               onClick={() => onOpenSaleReceipt(sale)}
-                              className="text-primary hover:underline font-semibold text-[10px] cursor-pointer"
+                              className="text-nav-active-text hover:underline font-semibold text-[10px] cursor-pointer"
                             >
                               Print Memo
                             </button>

@@ -195,7 +195,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
       <div className="flex items-center justify-between no-print">
         <div>
           <h2 className="text-base font-bold text-ink flex items-center gap-2">
-            <BarChart3 className="w-5 h-5 text-primary" />
+            <BarChart3 className="w-5 h-5 text-nav-active-text" />
             <span>Automatic Financial Reports</span>
           </h2>
           <p className="text-xs text-muted">
@@ -210,7 +210,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
             className="px-3 py-1.5 rounded-xl bg-inner hover:bg-inner text-ink text-xs font-semibold flex items-center gap-1.5 border border-line-strong active:scale-95 transition-all"
             title="Export as CSV"
           >
-            <Download className="w-4 h-4 text-primary" />
+            <Download className="w-4 h-4 text-nav-active-text" />
             <span className="hidden sm:inline">CSV</span>
           </button>
 
@@ -264,7 +264,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                 value={selectedMonth}
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 onChange={(e) => setSelectedMonth(parseInt(e.target.value))}
-                className="bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-primary"
+                className="bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-line-strong"
               >
                 {[
                   'January', 'February', 'March', 'April', 'May', 'June',
@@ -278,7 +278,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                 value={selectedYear}
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 onChange={(e) => setSelectedYear(parseInt(e.target.value))}
-                className="bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-primary"
+                className="bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-line-strong"
               >
                 {[2025, 2026, 2027, 2028].map((y) => (
                   <option key={y} value={y}>{y}</option>
@@ -290,7 +290,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
           {/* Section 14 Card Format */}
           <div className="bg-card border border-line rounded-3xl p-6 shadow-card space-y-5">
             <div className="border-b border-line pb-4">
-              <div className="text-[11px] font-mono text-primary font-bold uppercase tracking-wider">
+              <div className="text-[11px] font-mono text-nav-active-text font-bold uppercase tracking-wider">
                 Section 14 Business Summary
               </div>
               <h3 className="text-xl sm:text-2xl font-black tracking-tight text-ink mt-1">
@@ -409,7 +409,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                     style={{ direction: 'ltr', textAlign: 'left' }}
                     value={customRange.startDate}
                     onChange={(e) => setCustomRange((prev) => ({ ...prev, startDate: e.target.value }))}
-                    className="w-full bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                    className="w-full bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
                   />
                 </div>
                 <div>
@@ -420,7 +420,7 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                     style={{ direction: 'ltr', textAlign: 'left' }}
                     value={customRange.endDate}
                     onChange={(e) => setCustomRange((prev) => ({ ...prev, endDate: e.target.value }))}
-                    className="w-full bg-card border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                    className="w-full bg-input-bg border border-line-strong rounded-lg px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
                   />
                 </div>
               </div>

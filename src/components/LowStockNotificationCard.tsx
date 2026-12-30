@@ -109,7 +109,7 @@ export const LowStockNotificationCard: React.FC<LowStockNotificationCardProps> =
     return (
       <div className="bg-card border border-badge-green-text/35 rounded-2xl p-4 flex items-center justify-between text-xs shadow-card">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-xl bg-badge-green-bg border border-line-strong text-badge-green-text flex items-center justify-center shrink-0">
+          <div className="w-9 h-9 rounded-xl bg-badge-green-bg border border-badge-green-text/35 text-badge-green-text flex items-center justify-center shrink-0">
             <CheckCircle2 className="w-5 h-5" />
           </div>
           <div>
@@ -119,7 +119,7 @@ export const LowStockNotificationCard: React.FC<LowStockNotificationCardProps> =
             </p>
           </div>
         </div>
-        <span className="text-[10px] font-mono text-badge-green-text px-2.5 py-1 rounded-full bg-badge-green-bg border border-line-strong font-semibold">
+        <span className="text-[10px] font-mono text-badge-green-text px-2.5 py-1 rounded-full bg-badge-green-bg border border-badge-green-text/35 font-semibold">
           100% Stocked
         </span>
       </div>
@@ -132,7 +132,7 @@ export const LowStockNotificationCard: React.FC<LowStockNotificationCardProps> =
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2.5">
           <div className="relative">
-            <div className="w-9 h-9 rounded-xl bg-badge-yellow-bg border border-line-strong text-badge-yellow-text flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text flex items-center justify-center shrink-0">
               <Bell className="w-4 h-4 animate-bounce" />
             </div>
             {counts.depleted > 0 ? (
@@ -147,7 +147,7 @@ export const LowStockNotificationCard: React.FC<LowStockNotificationCardProps> =
               <h3 className="text-xs font-bold uppercase tracking-wider text-ink">
                 Low Stock Alert Notifications
               </h3>
-              <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-badge-yellow-bg border border-line-strong text-badge-yellow-text">
+              <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text">
                 {counts.total} items
               </span>
             </div>
@@ -276,7 +276,7 @@ export const LowStockNotificationCard: React.FC<LowStockNotificationCardProps> =
               },
               warning: {
                 cardBorder: 'border-line-strong bg-inner hover:border-line/30',
-                badgeBg: 'bg-badge-yellow-bg border border-badge-yellow-text/25 text-badge-yellow-text',
+                badgeBg: 'bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text',
                 dotColor: 'bg-badge-yellow-text',
                 barColor: 'bg-badge-yellow-text',
                 label: 'Below Minimum Level',

@@ -60,13 +60,13 @@ export const WhatsAppSharePromptModal: React.FC<WhatsAppSharePromptModalProps> =
         {/* Header */}
         <div className="flex items-center justify-between px-5 py-4 bg-primary text-white">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-card/15 text-white border border-white/20 flex items-center justify-center shadow-card">
+            <div className="w-10 h-10 rounded-2xl bg-white/15 text-white border border-white/28 flex items-center justify-center">
               <MessageSquare className="w-5 h-5" />
             </div>
             <div>
               <h3 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
                 <span>Send Bill on WhatsApp</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-nav-active-pill text-primary border border-badge-green-text/35 font-semibold">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-nav-active-pill text-nav-active-text border border-badge-green-text/35 font-semibold">
                   Instant Share
                 </span>
               </h3>
@@ -78,7 +78,7 @@ export const WhatsAppSharePromptModal: React.FC<WhatsAppSharePromptModalProps> =
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-xl text-white/80 hover:text-white hover:bg-card/10 transition-colors cursor-pointer"
+            className="p-1.5 rounded-xl text-white/80 hover:text-white hover:bg-white/15 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -90,7 +90,7 @@ export const WhatsAppSharePromptModal: React.FC<WhatsAppSharePromptModalProps> =
           <div className="bg-inner p-4 rounded-2xl border border-line-strong space-y-2.5">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <Receipt className="w-4 h-4 text-primary" />
+                <Receipt className="w-4 h-4 text-nav-active-text" />
                 <span className="font-bold text-ink font-mono">Invoice #{sale.billNumber}</span>
               </div>
               <span className="text-[11px] font-mono text-muted">
@@ -109,7 +109,7 @@ export const WhatsAppSharePromptModal: React.FC<WhatsAppSharePromptModalProps> =
               </div>
               <div className="text-right">
                 <span className="text-[10px] text-muted block">Total Amount</span>
-                <span className="font-bold text-sm text-primary font-mono">
+                <span className="font-bold text-sm text-nav-active-text font-mono">
                   {formatCurrency(sale.totalBill, currencySymbol)}
                 </span>
               </div>
@@ -139,7 +139,7 @@ export const WhatsAppSharePromptModal: React.FC<WhatsAppSharePromptModalProps> =
           <div className="space-y-1.5">
             <label className="text-ink font-semibold flex items-center justify-between">
               <span className="flex items-center gap-1.5">
-                <Phone className="w-3.5 h-3.5 text-primary" />
+                <Phone className="w-3.5 h-3.5 text-nav-active-text" />
                 <span>Customer WhatsApp Number</span>
               </span>
               <span className="text-[11px] text-muted font-normal">
@@ -160,7 +160,7 @@ export const WhatsAppSharePromptModal: React.FC<WhatsAppSharePromptModalProps> =
                   setPhoneError('');
                 }}
                 placeholder="e.g. 9876543210"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl pl-12 pr-4 py-2.5 text-ink font-mono text-sm placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl pl-12 pr-4 py-2.5 text-ink font-mono text-sm placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
             {phoneError ? (

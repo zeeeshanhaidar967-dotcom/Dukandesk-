@@ -58,9 +58,9 @@ export const TopAppBar: React.FC<TopAppBarProps> = ({
           ) : isOffline ? (
             <div className="w-2 h-2 rounded-full bg-muted/60" />
           ) : isError ? (
-            <div className="w-2 h-2 rounded-full bg-badge-red-bg" />
+            <div className="w-2 h-2 rounded-full bg-badge-red-text" />
           ) : (
-            <div className="w-2 h-2 rounded-full bg-badge-green-bg animate-pulse" />
+            <div className="w-2 h-2 rounded-full bg-badge-green-text animate-pulse" />
           )}
           <span
             className={`text-[10px] tracking-wider font-semibold ${

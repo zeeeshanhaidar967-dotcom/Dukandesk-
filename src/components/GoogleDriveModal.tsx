@@ -620,7 +620,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
             <div>
               <h3 className="text-sm sm:text-base font-bold text-ink flex items-center gap-2">
                 <span>{shopName} — Cloud Backup & Restore</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-nav-active-pill text-primary border border-badge-green-text/35">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-nav-active-pill text-nav-active-text border border-badge-green-text/35">
                   Google Drive My Drive
                 </span>
               </h3>
@@ -692,7 +692,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
               <div className="p-4 rounded-2xl bg-inner border border-line-strong space-y-3">
                 {isCheckingAuth && !isDriveConnected ? (
                   <div className="flex items-center gap-3 py-4 px-2 text-xs text-muted">
-                    <RefreshCw className="w-4 h-4 animate-spin text-primary" />
+                    <RefreshCw className="w-4 h-4 animate-spin text-nav-active-text" />
                     <span>Checking Google Drive connection...</span>
                   </div>
                 ) : !isDriveConnected ? (
@@ -743,7 +743,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
                             className="w-10 h-10 rounded-full border border-badge-green-text/35"
                           />
                         ) : (
-                          <div className="w-10 h-10 rounded-full bg-nav-active-pill border border-badge-green-text/35 text-primary flex items-center justify-center font-bold">
+                          <div className="w-10 h-10 rounded-full bg-nav-active-pill border border-badge-green-text/35 text-nav-active-text flex items-center justify-center font-bold">
                             {displayUser?.displayName?.[0] || displayUser?.email?.[0] || 'G'}
                           </div>
                         )}
@@ -842,7 +842,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
                   <div className="p-2.5 rounded-xl bg-card border border-line-strong space-y-1">
                     <div className="text-[10px] text-muted">Available Cloud Backups</div>
                     <div className="font-semibold text-ink font-mono flex items-center gap-1.5">
-                      <Database className="w-3.5 h-3.5 text-primary shrink-0" />
+                      <Database className="w-3.5 h-3.5 text-nav-active-text shrink-0" />
                       <span>{backups.length} version(s) in Drive</span>
                     </div>
                     <div className="text-[10px] text-muted">
@@ -853,7 +853,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
 
                 {/* Scope error prompt */}
                 {scopeError && (
-                  <div className="p-3 rounded-xl bg-badge-yellow-bg border border-[#F2A31B]/40 text-xs text-badge-yellow-text flex items-start gap-2.5">
+                  <div className="p-3 rounded-xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-xs text-badge-yellow-text flex items-start gap-2.5">
                     <AlertTriangle className="w-4 h-4 text-badge-yellow-text shrink-0 mt-0.5" />
                     <div className="space-y-1">
                       <div className="font-bold">Google Drive Permissions Required</div>
@@ -924,7 +924,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
                   <div className="flex items-center justify-between border-b border-line-strong pb-2.5">
                     <div>
                       <h4 className="text-xs font-bold text-ink flex items-center gap-1.5">
-                        <CloudDownload className="w-4 h-4 text-primary" />
+                        <CloudDownload className="w-4 h-4 text-nav-active-text" />
                         <span>Available Cloud Backups in Google Drive</span>
                       </h4>
                       <p className="text-[11px] text-muted">
@@ -944,7 +944,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
 
                   {isLoadingBackups ? (
                     <div className="text-center py-8 text-xs text-muted flex items-center justify-center gap-2">
-                      <RefreshCw className="w-4 h-4 animate-spin text-primary" />
+                      <RefreshCw className="w-4 h-4 animate-spin text-nav-active-text" />
                       <span>Loading backups from Google Drive...</span>
                     </div>
                   ) : backups.length === 0 ? (
@@ -975,7 +975,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
                                     {b.name}
                                   </span>
                                   {isLatest && (
-                                    <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-nav-active-pill text-primary border border-badge-green-text/35">
+                                    <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-nav-active-pill text-nav-active-text border border-badge-green-text/35">
                                       Latest Version
                                     </span>
                                   )}
@@ -1013,7 +1013,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
                   <div className="flex items-center justify-between border-b border-line-strong pb-2.5">
                     <div>
                       <h4 className="text-xs font-bold text-ink flex items-center gap-1.5">
-                        <History className="w-4 h-4 text-primary" />
+                        <History className="w-4 h-4 text-nav-active-text" />
                         <span>Dated Backup History ({backups.length})</span>
                       </h4>
                       <p className="text-[11px] text-muted">
@@ -1068,7 +1068,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
               {activeTab === 'overview' && (
                 <div className="p-4 rounded-2xl bg-inner border border-line-strong space-y-3">
                   <h4 className="text-xs font-bold text-ink flex items-center gap-1.5">
-                    <ShieldCheck className="w-4 h-4 text-primary" />
+                    <ShieldCheck className="w-4 h-4 text-nav-active-text" />
                     <span>Disaster Recovery & Phone Replacement Guarantee</span>
                   </h4>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs text-ink">
@@ -1119,7 +1119,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
         <div className="fixed inset-0 z-60 bg-black/50 backdrop-blur-md flex items-center justify-center p-3 sm:p-4">
           <div className="bg-card border border-line rounded-3xl max-w-md w-full p-5 space-y-4 shadow-card animate-in zoom-in-95">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-badge-yellow-bg border border-[#F2A31B]/30 text-badge-yellow-text flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-2xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text flex items-center justify-center shrink-0">
                 <AlertTriangle className="w-5 h-5" />
               </div>
               <div>
@@ -1132,7 +1132,7 @@ export const GoogleDriveModal: React.FC<GoogleDriveModalProps> = ({
 
             {isLoadingPreview ? (
               <div className="py-8 text-center text-xs text-muted flex items-center justify-center gap-2">
-                <RefreshCw className="w-4 h-4 animate-spin text-primary" />
+                <RefreshCw className="w-4 h-4 animate-spin text-nav-active-text" />
                 <span>Downloading and validating backup structure...</span>
               </div>
             ) : previewBackupData ? (

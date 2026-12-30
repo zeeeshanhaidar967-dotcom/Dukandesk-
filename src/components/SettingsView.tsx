@@ -291,7 +291,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       {/* Top Header */}
       <div>
         <h2 className="text-base font-bold text-ink flex items-center gap-2">
-          <Settings className="w-5 h-5 text-primary" />
+          <Settings className="w-5 h-5 text-nav-active-text" />
           <span>Shop & Database Settings</span>
         </h2>
         <p className="text-muted mt-0.5">
@@ -310,7 +310,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       <div className="bg-card border border-line rounded-3xl p-5 space-y-4 shadow-card">
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <Store className="w-4 h-4 text-primary" />
+            <Store className="w-4 h-4 text-nav-active-text" />
             <h3 className="font-bold text-ink text-sm">Shop Profile & Bill Settings</h3>
           </div>
           {saveSuccess && (
@@ -331,7 +331,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               required
               value={shopName}
               onChange={(e) => setShopName(e.target.value)}
-              className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink font-medium text-left focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink font-medium text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
             />
           </div>
 
@@ -345,7 +345,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 required
                 value={ownerName}
                 onChange={(e) => setOwnerName(e.target.value)}
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -357,7 +357,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink font-mono text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
@@ -371,7 +371,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 style={{ direction: 'ltr', textAlign: 'left' }}
                 value={address}
                 onChange={(e) => setAddress(e.target.value)}
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -383,7 +383,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 style={{ direction: 'ltr', textAlign: 'center' }}
                 value={currencySymbol}
                 onChange={(e) => setCurrencySymbol(e.target.value)}
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink font-mono font-bold text-center focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink font-mono font-bold text-center focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
@@ -396,7 +396,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               style={{ direction: 'ltr', textAlign: 'left' }}
               value={receiptFooter}
               onChange={(e) => setReceiptFooter(e.target.value)}
-              className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
             />
           </div>
 
@@ -413,10 +413,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       <div className="bg-card border border-line rounded-3xl p-5 space-y-4 shadow-card">
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <MessageSquare className="w-4 h-4 text-primary" />
+            <MessageSquare className="w-4 h-4 text-nav-active-text" />
             <h3 className="font-bold text-ink text-sm">Billing & WhatsApp Sharing Settings</h3>
           </div>
-          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-line-strong">
+          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-badge-green-text/35">
             BILLING SYSTEM
           </span>
         </div>
@@ -463,7 +463,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       <div className="bg-card border border-line rounded-3xl p-5 space-y-4 shadow-card">
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <Shield className="w-4 h-4 text-primary" />
+            <Shield className="w-4 h-4 text-nav-active-text" />
             <h3 className="font-bold text-ink text-sm">Security & Owner PIN Lock</h3>
           </div>
           {pinSuccess && (
@@ -495,7 +495,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 value={currentPin}
                 onChange={(e) => setCurrentPin(e.target.value)}
                 placeholder={settings.isPinSet ? '******' : 'None set'}
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -510,7 +510,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 value={newPin}
                 onChange={(e) => setNewPin(e.target.value)}
                 placeholder="******"
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -525,7 +525,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 value={confirmNewPin}
                 onChange={(e) => setConfirmNewPin(e.target.value)}
                 placeholder="******"
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
@@ -543,10 +543,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       <div className="bg-card border border-line rounded-3xl p-5 space-y-4 shadow-card">
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <Database className="w-4 h-4 text-primary" />
+            <Database className="w-4 h-4 text-nav-active-text" />
             <h3 className="font-bold text-ink text-sm">Android Room SQLite Database Backup</h3>
           </div>
-          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-line-strong">
+          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-badge-green-text/35">
             OFFLINE PERSISTENT
           </span>
         </div>
@@ -559,7 +559,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         {onOpenGoogleDrive && (
           <div className="p-4 rounded-2xl bg-inner border border-line-strong flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-sm">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-badge-blue-bg border border-line-strong text-badge-blue-text flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-badge-blue-bg border border-badge-blue-text/35 text-badge-blue-text flex items-center justify-center shrink-0">
                 <Cloud className="w-5 h-5" />
               </div>
               <div>
@@ -700,12 +700,12 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             </p>
           </div>
           {isProduction ? (
-            <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-badge-green-bg text-badge-green-text border border-line-strong flex items-center gap-1.5 self-start sm:self-auto">
+            <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-badge-green-bg text-badge-green-text border border-badge-green-text/35 flex items-center gap-1.5 self-start sm:self-auto">
               <ShieldCheck className="w-3.5 h-3.5" />
               <span>PRODUCTION MODE: ON</span>
             </span>
           ) : (
-            <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-badge-yellow-bg text-badge-yellow-text border border-line-strong flex items-center gap-1.5 self-start sm:self-auto">
+            <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-badge-yellow-bg text-badge-yellow-text border border-badge-yellow-text/35 flex items-center gap-1.5 self-start sm:self-auto">
               <AlertTriangle className="w-3.5 h-3.5" />
               <span>TESTING MODE (DEMO)</span>
             </span>
@@ -716,8 +716,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         <div
           className={`p-4 rounded-2xl border transition-all ${
             isProduction
-              ? 'bg-badge-green-bg/50 border-line-strong shadow-sm'
-              : 'bg-badge-yellow-bg/50 border-line-strong'
+              ? 'bg-badge-green-bg/50 border-badge-green-text/35 shadow-sm'
+              : 'bg-badge-yellow-bg/50 border-badge-yellow-text/35'
           }`}
         >
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -777,7 +777,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-bold text-ink text-xs">Demo/Test Reset</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-blue-bg text-badge-blue-text border border-line-strong">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-blue-bg text-badge-blue-text border border-badge-blue-text/35">
                   Sample Data
                 </span>
               </div>
@@ -801,7 +801,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 <span className="font-bold text-badge-red-text text-xs">
                   Clear All Records (Clean Shop) → Protected Emergency Wipe
                 </span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-red-bg text-badge-red-text border border-line-strong">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-red-bg text-badge-red-text border border-badge-red-text/35">
                   {isProduction ? 'PIN + Cloud Backup Guarded' : 'Quick Test Wipe'}
                 </span>
               </div>
@@ -836,7 +836,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-bold text-ink text-xs">Google Drive Backup</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-line-strong">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-badge-green-text/35">
                   External Cloud Storage
                 </span>
               </div>
@@ -862,7 +862,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-bold text-ink text-xs">Google Drive Restore</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-blue-bg text-badge-blue-text border border-line-strong">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-badge-blue-bg text-badge-blue-text border border-badge-blue-text/35">
                   Disaster Recovery
                 </span>
               </div>
@@ -967,7 +967,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 value={toggleProdPin}
                 onChange={(e) => setToggleProdPin(e.target.value)}
                 placeholder="******"
-                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono text-sm focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono text-sm focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
 
@@ -1012,8 +1012,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                   <span
                     className={`text-[10px] font-semibold px-2 py-0.5 rounded-full inline-block mt-0.5 ${
                       isProduction
-                        ? 'bg-badge-red-bg text-badge-red-text border border-line-strong'
-                        : 'bg-badge-yellow-bg text-badge-yellow-text border border-line-strong'
+                        ? 'bg-badge-red-bg text-badge-red-text border border-badge-red-text/35'
+                        : 'bg-badge-yellow-bg text-badge-yellow-text border border-badge-yellow-text/35'
                     }`}
                   >
                     {isProduction ? 'PRODUCTION SAFEGUARDS ENFORCED' : 'DEMO TESTING MODE'}
@@ -1095,7 +1095,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     value={wipePinInput}
                     onChange={(e) => setWipePinInput(e.target.value)}
                     placeholder="Enter Owner PIN"
-                    className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono text-sm tracking-widest focus:border-badge-red-text focus:outline-none"
+                    className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono text-sm tracking-widest focus:border-badge-red-text focus:outline-none"
                   />
                 </div>
 
@@ -1112,7 +1112,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     value={wipePhraseInput}
                     onChange={(e) => setWipePhraseInput(e.target.value)}
                     placeholder="DELETE ALL DATA"
-                    className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono text-xs uppercase tracking-wider focus:border-badge-red-text focus:outline-none"
+                    className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-center text-ink font-mono text-xs uppercase tracking-wider focus:border-badge-red-text focus:outline-none"
                   />
                   {wipePhraseInput && wipePhraseInput.trim() !== 'DELETE ALL DATA' && (
                     <span className="text-[10px] text-badge-yellow-text block mt-1 text-center font-mono">

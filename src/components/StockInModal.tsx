@@ -107,7 +107,7 @@ export const StockInModal: React.FC<StockInModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-nav-active-pill text-primary flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-nav-active-pill text-nav-active-text flex items-center justify-center">
               <PackagePlus className="w-4 h-4" />
             </div>
             <div>
@@ -140,7 +140,7 @@ export const StockInModal: React.FC<StockInModalProps> = ({
               value={selectedProductId}
               style={{ direction: 'ltr', textAlign: 'left' }}
               onChange={(e) => setSelectedProductId(e.target.value)}
-              className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink font-medium text-xs focus:ring-1 focus:ring-primary focus:border-line"
+              className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink font-medium text-xs focus:ring-1 focus:ring-line-strong focus:border-line"
             >
               {products.map((p) => (
                 <option key={p.id} value={p.id}>
@@ -165,7 +165,7 @@ export const StockInModal: React.FC<StockInModalProps> = ({
               value={quantityReceived}
               onChange={(e) => setQuantityReceived(e.target.value)}
               placeholder="e.g. 50"
-              className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono font-bold text-sm text-left focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink font-mono font-bold text-sm text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
             />
           </div>
 
@@ -189,14 +189,14 @@ export const StockInModal: React.FC<StockInModalProps> = ({
                 autoComplete="off"
                 value={purchasePrice}
                 onChange={(e) => setPurchasePrice(e.target.value)}
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl pl-7 pr-3 py-2 text-ink font-mono font-semibold text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl pl-7 pr-3 py-2 text-ink font-mono font-semibold text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
 
           {/* Real-time Automatic Math Preview (Exact prompt requirement 3) */}
           <div className="p-3 rounded-2xl bg-inner border border-line-strong space-y-2 text-xs">
-            <div className="text-[11px] font-bold text-primary flex items-center gap-1.5">
+            <div className="text-[11px] font-bold text-nav-active-text flex items-center gap-1.5">
               <TrendingUp className="w-3.5 h-3.5" />
               <span>AUTOMATIC CALCULATION PREVIEW</span>
             </div>
@@ -210,7 +210,7 @@ export const StockInModal: React.FC<StockInModalProps> = ({
                 <span>New stock received:</span>
                 <span className="font-bold">+{qtyParsed} {unit}</span>
               </div>
-              <div className="flex justify-between border-t border-line-strong pt-1 text-primary font-bold">
+              <div className="flex justify-between border-t border-line-strong pt-1 text-nav-active-text font-bold">
                 <span>New stock after confirmation:</span>
                 <span className="text-sm">{calculatedNewStock} {unit}</span>
               </div>
@@ -235,7 +235,7 @@ export const StockInModal: React.FC<StockInModalProps> = ({
                 value={supplierReference}
                 onChange={(e) => setSupplierReference(e.target.value)}
                 placeholder="e.g. INV-9042"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
             <div>
@@ -250,7 +250,7 @@ export const StockInModal: React.FC<StockInModalProps> = ({
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder="e.g. Morbi Factory"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-2.5 py-1.5 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>

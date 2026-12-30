@@ -97,7 +97,7 @@ export const ReceivePaymentModal: React.FC<ReceivePaymentModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between border-b border-line-strong pb-3">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-nav-active-pill text-primary flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-nav-active-pill text-nav-active-text flex items-center justify-center">
               <Wallet className="w-4 h-4" />
             </div>
             <div>
@@ -136,7 +136,7 @@ export const ReceivePaymentModal: React.FC<ReceivePaymentModalProps> = ({
                   setAmountInput(String(cust.outstandingBalance));
                 }
               }}
-              className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-ink font-medium text-xs focus:ring-1 focus:ring-primary focus:border-line"
+              className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-ink font-medium text-xs focus:ring-1 focus:ring-line-strong focus:border-line"
             >
               {selectableCustomers.map((c: CustomerEntity) => (
                 <option key={c.id} value={c.id}>
@@ -157,7 +157,7 @@ export const ReceivePaymentModal: React.FC<ReceivePaymentModalProps> = ({
                   <button
                     type="button"
                     onClick={() => setAmountInput(String(currentDue))}
-                    className="px-2 py-0.5 rounded bg-nav-active-pill border border-badge-green-text/35 text-[10px] text-primary font-bold hover:bg-nav-active-pill"
+                    className="px-2 py-0.5 rounded bg-nav-active-pill border border-badge-green-text/35 text-[10px] text-nav-active-text font-bold hover:opacity-90"
                   >
                     Full Due ({formatCurrency(currentDue, settings.currencySymbol)})
                   </button>
@@ -186,7 +186,7 @@ export const ReceivePaymentModal: React.FC<ReceivePaymentModalProps> = ({
                 value={amountInput}
                 onChange={(e) => setAmountInput(e.target.value)}
                 placeholder="Enter amount collected"
-                className="w-full bg-card border border-line-strong focus:border-line rounded-xl pl-7 pr-3 py-2 text-ink font-mono font-bold text-sm text-left focus:outline-none focus:ring-1 focus:ring-primary"
+                className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl pl-7 pr-3 py-2 text-ink font-mono font-bold text-sm text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
               />
             </div>
           </div>
@@ -247,7 +247,7 @@ export const ReceivePaymentModal: React.FC<ReceivePaymentModalProps> = ({
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="e.g. UPI Ref #904821 or Cash receipt memo"
-              className="w-full bg-card border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-input-bg border border-line-strong focus:border-line rounded-xl px-3 py-2 text-ink text-left focus:outline-none focus:ring-1 focus:ring-line-strong"
             />
           </div>
 

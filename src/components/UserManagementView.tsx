@@ -339,7 +339,7 @@ export function UserManagementView({ currentUserEmail, currentUserUid }: UserMan
             title="Refresh users from Firestore"
             className="px-3 py-2 bg-inner hover:bg-inner text-ink border border-line-strong text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer disabled:opacity-50"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? 'animate-spin text-primary' : ''}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? 'animate-spin text-nav-active-text' : ''}`} />
             <span>Reload</span>
           </button>
 
@@ -473,7 +473,7 @@ export function UserManagementView({ currentUserEmail, currentUserUid }: UserMan
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search registered users by name or Google email..."
-            className="w-full bg-card border border-line-strong rounded-lg pl-9 pr-3 py-1.5 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+            className="w-full bg-input-bg border border-line-strong rounded-lg pl-9 pr-3 py-1.5 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
           />
         </div>
 
@@ -518,7 +518,7 @@ export function UserManagementView({ currentUserEmail, currentUserUid }: UserMan
       <div className="space-y-2.5">
         {isLoading ? (
           <div className="bg-card border border-line rounded-xl p-8 text-center text-muted text-xs flex items-center justify-center gap-2 shadow-card">
-            <RefreshCw className="w-4 h-4 animate-spin text-primary" />
+            <RefreshCw className="w-4 h-4 animate-spin text-nav-active-text" />
             <span>Loading user accounts from Firestore...</span>
           </div>
         ) : firestoreReadError ? (
@@ -546,10 +546,10 @@ export function UserManagementView({ currentUserEmail, currentUserUid }: UserMan
             <div>
               <p className="text-ink font-bold text-sm">0 registered accounts in Firestore</p>
               <p className="text-muted text-xs mt-1 max-w-md mx-auto">
-                No user profiles have been stored in the Firestore <code className="text-primary font-mono font-semibold">users</code> collection yet.
+                No user profiles have been stored in the Firestore <code className="text-nav-active-text font-mono font-semibold">users</code> collection yet.
                 {auth.currentUser?.email && (
                   <span className="block mt-1 text-ink">
-                    You are logged in as <span className="text-primary font-semibold">{auth.currentUser.email}</span>. Click below to register your admin profile to Firestore:
+                    You are logged in as <span className="text-nav-active-text font-semibold">{auth.currentUser.email}</span>. Click below to register your admin profile to Firestore:
                   </span>
                 )}
               </p>
@@ -776,7 +776,7 @@ export function UserManagementView({ currentUserEmail, currentUserUid }: UserMan
                     value={createName}
                     onChange={(e) => setCreateName(e.target.value)}
                     placeholder="e.g. Ramesh Kumar / Stock Viewer"
-                    className="w-full bg-card border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                    className="w-full bg-input-bg border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
                     required
                   />
                 </div>
@@ -796,7 +796,7 @@ export function UserManagementView({ currentUserEmail, currentUserUid }: UserMan
                     value={createEmail}
                     onChange={(e) => setCreateEmail(e.target.value)}
                     placeholder="team.member@gmail.com"
-                    className="w-full bg-card border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                    className="w-full bg-input-bg border border-line-strong rounded-xl pl-9 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
                     required
                   />
                 </div>

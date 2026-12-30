@@ -299,7 +299,7 @@ export const BillPhotoReturnView: React.FC<BillPhotoReturnViewProps> = ({
       {step === 'UPLOAD' && (
         <div className="space-y-4">
           <div className="p-6 bg-card border border-line rounded-3xl text-center space-y-4 shadow-card">
-            <div className="w-16 h-16 rounded-2xl bg-badge-red-bg text-badge-red-text border border-line-strong flex items-center justify-center mx-auto shadow-inner">
+            <div className="w-16 h-16 rounded-2xl bg-badge-red-bg text-badge-red-text border border-badge-red-text/35 flex items-center justify-center mx-auto shadow-inner">
               <Camera className="w-8 h-8" />
             </div>
 
@@ -364,7 +364,7 @@ export const BillPhotoReturnView: React.FC<BillPhotoReturnViewProps> = ({
       {/* STEP: NO MATCH */}
       {step === 'NO_MATCH' && (
         <div className="p-6 bg-card border border-line rounded-3xl text-center space-y-4 shadow-card">
-          <div className="w-14 h-14 rounded-2xl bg-badge-yellow-bg border border-line-strong text-badge-yellow-text flex items-center justify-center mx-auto">
+          <div className="w-14 h-14 rounded-2xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text flex items-center justify-center mx-auto">
             <AlertTriangle className="w-7 h-7" />
           </div>
 
@@ -449,7 +449,7 @@ export const BillPhotoReturnView: React.FC<BillPhotoReturnViewProps> = ({
                   <div className="font-mono font-bold text-ink text-xs">
                     {formatCurrency(cand.sale.totalBill, settings.currencySymbol)}
                   </div>
-                  <span className="inline-block mt-1 text-[10px] font-bold text-badge-red-text bg-badge-red-bg px-2 py-0.5 rounded-lg border border-line-strong">
+                  <span className="inline-block mt-1 text-[10px] font-bold text-badge-red-text bg-badge-red-bg px-2 py-0.5 rounded-lg border border-badge-red-text/35">
                     Select Bill ➔
                   </span>
                 </div>
@@ -664,7 +664,7 @@ export const BillPhotoReturnView: React.FC<BillPhotoReturnViewProps> = ({
                   value={returnNotes}
                   onChange={(e) => setReturnNotes(e.target.value)}
                   placeholder="Optional return memo / reason"
-                  className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary"
+                  className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong"
                 />
               </div>
             </div>
@@ -767,7 +767,7 @@ export const BillPhotoReturnView: React.FC<BillPhotoReturnViewProps> = ({
             </div>
 
             {/* Stock restock preview */}
-            <div className="p-2.5 rounded-xl bg-badge-green-bg border border-line-strong text-[11px] space-y-0.5">
+            <div className="p-2.5 rounded-xl bg-badge-green-bg border border-badge-green-text/35 text-[11px] space-y-0.5">
               <div className="font-bold text-badge-green-text flex items-center gap-1.5">
                 <Package className="w-3.5 h-3.5" />
                 <span>Inventory Restocked (Stock +):</span>

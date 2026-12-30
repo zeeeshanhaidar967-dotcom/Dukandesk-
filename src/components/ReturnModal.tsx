@@ -494,7 +494,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between border-b border-line-strong pb-3 shrink-0">
           <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-xl bg-badge-red-bg border border-line-strong text-badge-red-text flex items-center justify-center">
+            <div className="w-10 h-10 rounded-xl bg-badge-red-bg border border-badge-red-text/35 text-badge-red-text flex items-center justify-center">
               <RotateCcw className="w-5 h-5" />
             </div>
             <div>
@@ -589,7 +589,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                   {!photoFile ? (
                     /* Initial Upload / Camera Prompt */
                     <div className="p-4 rounded-2xl bg-inner border border-line-strong text-center space-y-3">
-                      <div className="w-12 h-12 rounded-2xl bg-badge-yellow-bg border border-line-strong text-badge-yellow-text flex items-center justify-center mx-auto">
+                      <div className="w-12 h-12 rounded-2xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-badge-yellow-text flex items-center justify-center mx-auto">
                         <Camera className="w-6 h-6" />
                       </div>
                       <div>
@@ -694,7 +694,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
 
                         {selectedSale ? (
                           /* Highlighted Matched Sale Card */
-                          <div className="p-3 rounded-xl bg-badge-green-bg/50 border border-line-strong text-xs space-y-1.5">
+                          <div className="p-3 rounded-xl bg-badge-green-bg/50 border border-badge-green-text/35 text-xs space-y-1.5">
                             <div className="flex items-center justify-between">
                               <div className="flex items-center gap-2">
                                 <span className="font-mono font-bold text-badge-green-text text-xs">
@@ -735,7 +735,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                         ) : (
                           /* No confident match - show candidates or manual selector */
                           <div className="space-y-2">
-                            <div className="p-2.5 rounded-xl bg-badge-yellow-bg border border-line-strong text-[11px] text-badge-yellow-text">
+                            <div className="p-2.5 rounded-xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-[11px] text-badge-yellow-text">
                               Please select which original bill corresponds to this return:
                             </div>
 
@@ -766,7 +766,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                                   const s = sales.find((x) => x.id === e.target.value);
                                   if (s) handleSelectMatchedSale(s);
                                 }}
-                                className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-xs text-ink font-medium"
+                                className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-xs text-ink font-medium"
                               >
                                 <option value="">-- Choose Original Bill ({sales.length} available) --</option>
                                 {sales.map((s) => (
@@ -823,7 +823,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                           value={customerSearchQuery}
                           onChange={(e) => setCustomerSearchQuery(e.target.value)}
                           placeholder="Type name e.g. Vivek..."
-                          className="w-full bg-card border border-line-strong rounded-xl pl-8 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                          className="w-full bg-input-bg border border-line-strong rounded-xl pl-8 pr-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
                         />
                       </div>
 
@@ -831,7 +831,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                         value={selectedCustomerId}
                         style={{ direction: 'ltr', textAlign: 'left' }}
                         onChange={(e) => handleSelectCustomer(e.target.value)}
-                        className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-xs text-ink font-medium focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-xs text-ink font-medium focus:outline-none focus:ring-1 focus:ring-line-strong"
                       >
                         <option value="">-- Choose Customer ({filteredCustomers.length}) --</option>
                         {filteredCustomers.map((c) => (
@@ -970,7 +970,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                               <div className="font-bold text-ink text-xs flex items-center gap-1.5 flex-wrap">
                                 <span>{item.productName}</span>
                                 {photoMatchedItem && (
-                                  <span className="px-1.5 py-0.5 rounded text-[9px] font-semibold bg-badge-yellow-bg text-badge-yellow-text border border-line-strong">
+                                  <span className="px-1.5 py-0.5 rounded text-[9px] font-semibold bg-badge-yellow-bg text-badge-yellow-text border border-badge-yellow-text/35">
                                     Detected in Photo ({photoMatchedItem.quantity} {item.unit})
                                   </span>
                                 )}
@@ -989,7 +989,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                                   Fully Returned
                                 </span>
                               ) : (
-                                <span className="px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-line-strong text-[10px] font-bold">
+                                <span className="px-2 py-0.5 rounded bg-badge-green-bg text-badge-green-text border border-badge-green-text/35 text-[10px] font-bold">
                                   Eligible: {eligibleQty} {item.unit}
                                 </span>
                               )}
@@ -1119,7 +1119,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
 
                   {/* Handling excess amount */}
                   {excessAmount > 0 && (
-                    <div className="p-3 rounded-xl bg-badge-yellow-bg border border-line-strong text-xs space-y-2">
+                    <div className="p-3 rounded-xl bg-badge-yellow-bg border border-badge-yellow-text/35 text-xs space-y-2">
                       <div className="flex items-center justify-between text-badge-yellow-text font-bold text-[11px]">
                         <span>Return Value Exceeds Due by:</span>
                         <span className="font-mono text-sm">
@@ -1179,7 +1179,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
                       value={returnNotes}
                       onChange={(e) => setReturnNotes(e.target.value)}
                       placeholder="Optional return reason (e.g. Excess tiles after renovation)..."
-                      className="w-full bg-card border border-line-strong rounded-xl px-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-primary text-left"
+                      className="w-full bg-input-bg border border-line-strong rounded-xl px-3 py-2 text-xs text-ink placeholder-placeholder focus:outline-none focus:ring-1 focus:ring-line-strong text-left"
                     />
                   </div>
                 </div>
@@ -1213,7 +1213,7 @@ export const ReturnModal: React.FC<ReturnModalProps> = ({
         <div className="fixed inset-0 z-60 bg-black/50 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
           <div className="bg-card border border-line rounded-3xl max-w-sm w-full p-5 space-y-4 shadow-card">
             <div className="flex items-center gap-2.5">
-              <div className="w-10 h-10 rounded-2xl bg-badge-red-bg border border-line-strong text-badge-red-text flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-2xl bg-badge-red-bg border border-badge-red-text/35 text-badge-red-text flex items-center justify-center shrink-0">
                 <AlertTriangle className="w-5 h-5" />
               </div>
               <div>
